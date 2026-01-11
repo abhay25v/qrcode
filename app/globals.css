@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 220 14% 4%;
+  --foreground: 0 0% 100%;
+  --muted: 220 14% 16%;
+  --muted-foreground: 220 14% 65%;
+  --accent: 181 83% 65%;
+  --accent-foreground: 222 47% 11%;
+  --primary: 262 83% 66%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 222 14% 15%;
+  --secondary-foreground: 0 0% 100%;
+  --border: 220 14% 15%;
+  --input: 220 14% 18%;
+  --ring: 262 83% 66%;
+  --card: 222 14% 12%;
+  --card-foreground: 0 0% 100%;
+  --radius: 14px;
+}
+
+* {
+  @apply border-border;
+}
+
+body {
+  @apply bg-background text-foreground font-sans antialiased;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--background));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted));
+  border-radius: 999px;
+}
