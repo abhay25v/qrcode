@@ -43,3 +43,9 @@ body {
   background: hsl(var(--muted));
   border-radius: 999px;
 }
+
+@layer components {
+  main {
+    @apply px-0;
+  }
+}

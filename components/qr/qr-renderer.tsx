@@ -112,26 +112,26 @@ export const QRPreview: React.FC = () => {
   const handleRefresh = () => updateQR();
 
   return (
-    <Card className="flex flex-col gap-4 bg-gradient-to-br from-slate-900/80 via-slate-900 to-slate-950">
-      <div className="flex items-center justify-between">
+    <Card className="flex flex-col gap-3 md:gap-4 bg-gradient-to-br from-slate-900/80 via-slate-900 to-slate-950">
+      <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 sm:gap-3">
         <div>
           <p className="text-xs uppercase tracking-[0.3em] text-muted-foreground">Live preview</p>
-          <h3 className="font-display text-xl">High-fidelity QR</h3>
+          <h3 className="font-display text-lg sm:text-xl">High-fidelity QR</h3>
         </div>
-        <div className="flex gap-2">
-          <Button variant="ghost" size="icon" onClick={handleRefresh} title="Refresh rendering">
+        <div className="flex gap-2 flex-wrap">
+          <Button variant="ghost" size="icon" onClick={handleRefresh} title="Refresh rendering" className="h-9 w-9 sm:h-10 sm:w-10">
             <RefreshCw className="h-4 w-4" />
           </Button>
-          <Button onClick={() => handleDownload("png")} className="gap-2" size="sm">
+          <Button onClick={() => handleDownload("png")} className="gap-2 text-xs sm:text-sm" size="sm">
             <Download className="h-4 w-4" /> PNG
           </Button>
-          <Button variant="secondary" onClick={() => handleDownload("svg")} className="gap-2" size="sm">
+          <Button variant="secondary" onClick={() => handleDownload("svg")} className="gap-2 text-xs sm:text-sm" size="sm">
             <Download className="h-4 w-4" /> SVG
           </Button>
         </div>
       </div>
-      <div className="flex min-h-[360px] items-center justify-center rounded-lg border border-border bg-slate-950/60 p-6">
-        <div ref={containerRef} className="flex items-center justify-center"></div>
+      <div className="flex min-h-[280px] sm:min-h-[360px] items-center justify-center rounded-lg border border-border bg-slate-950/60 p-3 md:p-6 overflow-hidden">
+        <div ref={containerRef} className="flex items-center justify-center w-full h-full max-w-full"></div>
       </div>
     </Card>
   );
